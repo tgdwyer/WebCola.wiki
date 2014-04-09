@@ -1,1 +1,7 @@
+09/04/2014: I've made the specification of ideal linkDistance more d3 like.  You can now specify either a constant ideal length for all edges or a function that returns a specific length for each edge.  Here is [an example for specifying different link lengths](http://marvl.infotech.monash.edu/webcola/examples/ariel.html).
+You can also specify either a constant or per edge function for determining minimum separation for [flowLayout](http://marvl.infotech.monash.edu/webcola/examples/unix.html).
+Since these might be breaking changes for some people, I'm now making this cola.v2.min.js.
+
+07/04/2014: A fairly significant [clean-up](https://github.com/tgdwyer/WebCola/pull/18) by bollwyvl: now uses UMD to wrap everything in the cola object.  Note, if you were calling something in other "namespaces" like vpsc directly, you will now need to prefix it with cola, e.g. cola.vpsc.
+
 13/12/2013: I've finally bundled up and minified all the various bits and pieces of WebCoLa into a single file: cola.v1.min.js. I'm calling it V1 because I think it's stable and featureful enough for others to get some use out of. See the various examples. I'm also simplifying the naming of the library to cola.js, because the capitalisation of WebCoLa is getting annoying and I think it was a bit last decade.
