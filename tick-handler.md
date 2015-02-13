@@ -1,4 +1,4 @@
-[Copied from #69; someone should tidy up later.]
+[Copied from [#69](https://github.com/tgdwyer/WebCola/issues/69); someone should tidy up later.]
 
 `start()` invokes `adaptor.resume()` which invokes `adaptor.alpha` which, when called the first time, calls `kick` to set up a d3 timer to repeatedly invoke `adaptor.tick()`.
 
