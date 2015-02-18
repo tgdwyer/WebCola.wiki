@@ -20,6 +20,7 @@ Another option is to use one of the built in functions (```symmetricDiffLinkLeng
 Basically these functions, for each link, examine the neighbour sets of the source and target (call them a and b respectively) of that link and compute an ideal distance as follows:
 
 ```symmetricDiffLinkLengths```: sqrt(|a union b| - |a intersection b|)
+
 ```jaccardLinkLengths```: |a intersection b|/|a union b|
 
 (see [linklengths.ts](https://github.com/tgdwyer/WebCola/blob/master/WebCola/src/linklengths.ts) for precise definition).
