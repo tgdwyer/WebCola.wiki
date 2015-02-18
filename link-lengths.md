@@ -35,4 +35,4 @@ For example, in [one of the webcola examples with a dense 'small world' network]
             .start(30);
 ```
 
-Note that you must have defined the links before calling these length calculator methods as they examine the link structure to perform their computation.
+Note that the jaccard/symmetric link lengths are actually computed in the start function, so you can (re)set links before or after setting the links themselves.
