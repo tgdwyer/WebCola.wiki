@@ -62,3 +62,7 @@ You can turn an inequality constraint into an equality one simply by adding an e
 This would impose the constraint:
 
     graph.nodes[0].x + 30 == graph.nodes[1].x
+
+## Group constraints
+
+FIXME; for now see http://marvl.infotech.monash.edu/webcola/examples/smallgroups.html
