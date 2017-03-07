@@ -66,3 +66,7 @@ This would impose the constraint:
 ## Group constraints
 
 FIXME; for now see http://marvl.infotech.monash.edu/webcola/examples/smallgroups.html
+
+## Separation constraints
+
+FIXME; for now see http://marvl.infotech.monash.edu/webcola/examples/pageBoundsConstraints.html
