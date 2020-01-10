@@ -1,4 +1,4 @@
-By default links have a length of 20 (defined in [adaptor.js](https://github.com/tgdwyer/WebCola/blob/master/WebCola/src/adaptor.js)).
+By default links have a length of 20 (defined in [adaptor.ts](https://github.com/tgdwyer/WebCola/blob/master/WebCola/src/adaptor.ts)).
 
 The automatic layout will compute layout that tries to keep links (AKA edges) as close as possible to this length.
 
